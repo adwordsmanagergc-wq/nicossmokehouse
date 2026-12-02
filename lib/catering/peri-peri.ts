@@ -4,10 +4,11 @@ import { periPeriPost } from "@/lib/blog/peri-peri";
 /** Content for /peri-peri-catering-bali. */
 export const periPeriCatering = {
   slug: "peri-peri-catering-bali",
+  metaTitle: "Peri Peri Catering Bali | Flame-Grilled Chicken | Nico's",
   title: "Peri Peri Catering in Bali — Flame-Grilled Portuguese-African Chicken",
   eyebrow: "Catering · Peri Peri",
   metaDescription:
-    "Peri Peri catering across Bali — flame-grilled chicken with 6 signature sauces for your villa, wedding or event. The fresh alternative to Nando's.",
+    "Peri peri chicken catering anywhere in Bali, flame-grilled fresh at your villa, wedding or event with 6 signature sauces. Quote within a day on WhatsApp.",
   subtitle:
     "Flame-grilled Peri Peri chicken with 6 signature sauces, catered to villas, weddings and events across Bali.",
   meta: `${site.name} · Catering across ${site.address.region} · Open 12pm – 12am Daily`,

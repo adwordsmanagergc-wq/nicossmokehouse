@@ -272,10 +272,13 @@ export const family = {
 // -----------------------------------------------------------------------------
 export const seo = {
   title:
-    "Nico's Smokehouse | BBQ & Caribbean Restaurant in Canggu, Bali | Texas BBQ, Jerk Chicken & Peri Peri",
+    "Nico's Smokehouse | BBQ & Caribbean Restaurant in Canggu, Bali",
   description:
-    "Nico's Smokehouse — Canggu's air-conditioned BBQ restaurant. Texas smoked brisket, Jamaican jerk chicken and Peri Peri, plus Bali-wide catering.",
+    "Air-conditioned BBQ and Caribbean restaurant in Canggu, Bali. 14-hour smoked brisket, Jamaican jerk chicken and peri peri chicken. Open daily 12pm to midnight.",
   keywords: [
+    "restaurant Canggu",
+    "Caribbean food Canggu",
+    "peri peri chicken Canggu",
     "BBQ Canggu",
     "smokehouse Canggu",
     "Texas BBQ Bali",

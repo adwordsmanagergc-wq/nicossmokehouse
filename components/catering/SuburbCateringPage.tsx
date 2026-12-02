@@ -45,7 +45,8 @@ function pageDataFor(suburb: Suburb) {
   return {
     slug: `catering-${suburb.slug}`,
     title: `BBQ Catering in ${suburb.name}, Bali`,
-    metaDescription: `Nico's Smokehouse catering in ${suburb.name} — Texas BBQ, Caribbean jerk chicken and Peri Peri delivered to your villa or event. WhatsApp us to book.`,
+    metaTitle: `BBQ Catering ${suburb.name}, Bali | Villas & Events | Nico's`,
+    metaDescription: `BBQ catering in ${suburb.name}, Bali: smoked brisket, ribs, jerk chicken and peri peri delivered to your villa, wedding or event. Drop-off or full service. Quote within a day on WhatsApp.`,
     hero: { image: IMAGES.heroBg },
     faq: { items: buildFAQs(suburb) },
   };

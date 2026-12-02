@@ -3,10 +3,11 @@ import { site, links, IMAGES } from "@/lib/content";
 /** Copy for the "Jamaican & Caribbean Soul Food in Canggu, Bali" blog post. */
 export const caribbeanFoodPost = {
   slug: "caribbean-food-canggu-bali",
+  metaTitle: "Caribbean Food Canggu, Bali | Jerk Chicken & Oxtail | Nico's",
   title: "Where to Find Jamaican & Caribbean Soul Food in Canggu, Bali",
   eyebrow: "Blog · Caribbean",
   metaDescription:
-    "Nico's Smokehouse in Canggu serves authentic Jamaican jerk chicken, curry goat, oxtail and Caribbean soul food. The only real Caribbean restaurant in Bali.",
+    "Real Jamaican food in Canggu: jerk chicken, curry goat, oxtail, rice and peas and Guinness punch. Bali's Caribbean restaurant, open daily 12pm to midnight.",
   subtitle:
     "Craving authentic jerk chicken, curry goat, or oxtail in Bali? Discover the rich flavors of the Caribbean at Nico's Smokehouse.",
   meta: `${site.name} · ${site.area}, ${site.address.region} · Open 12pm – 12am Daily`,

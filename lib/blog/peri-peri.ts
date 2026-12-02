@@ -6,10 +6,11 @@ import { site, links, IMAGES } from "@/lib/content";
  */
 export const periPeriPost = {
   slug: "peri-peri-chicken-canggu-bali",
+  metaTitle: "Peri Peri Chicken Canggu, Bali | 6 Sauces | Nico's Smokehouse",
   title: "Where to Find Peri Peri Chicken in Canggu, Bali",
   eyebrow: "Blog · Peri Peri",
   metaDescription:
-    "Nico's Smokehouse serves authentic flame-grilled Peri Peri chicken in Canggu with 6 signature sauces from Lemon & Herb to Extra Hot. Open daily 12pm-midnight.",
+    "Flame-grilled peri peri chicken in Canggu, Bali with 6 signature sauces from Lemon & Herb to Extra Hot. Dine in or order for your villa. Open daily 12pm to midnight.",
   subtitle:
     "Authentic Portuguese-African peri peri, flame-grilled fresh in Canggu.",
   meta: `${site.name} · ${site.area}, ${site.address.region} · Open 12pm – 12am Daily`,
