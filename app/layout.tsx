@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Bebas_Neue, DM_Serif_Display, Source_Sans_3 } from "next/font/google";
 import { site, seo, analytics, IMAGES } from "@/lib/content";
+import { META_PIXEL_SNIPPET } from "@/lib/metaPixel";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import StickyBookButton from "@/components/StickyBookButton";
@@ -83,6 +84,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <StickyBookButton />
         </SiteChrome>
+
+        <Script id="meta-pixel" strategy="afterInteractive">
+          {META_PIXEL_SNIPPET}
+        </Script>
+        <noscript>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img height="1" width="1" style={{ display: "none" }} alt="" src="https://www.facebook.com/tr?id=1888597855659388&ev=PageView&noscript=1" />
+        </noscript>
 
         {analytics.googleAdsId ? (
           <>
