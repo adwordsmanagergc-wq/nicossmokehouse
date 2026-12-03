@@ -88,10 +88,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="meta-pixel" strategy="afterInteractive">
           {META_PIXEL_SNIPPET}
         </Script>
-        <noscript>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img height="1" width="1" style={{ display: "none" }} alt="" src="https://www.facebook.com/tr?id=1888597855659388&ev=PageView&noscript=1" />
-        </noscript>
 
         {analytics.googleAdsId ? (
           <>
