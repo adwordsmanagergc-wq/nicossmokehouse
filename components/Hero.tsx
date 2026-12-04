@@ -43,6 +43,12 @@ export default function Hero() {
           </div>
 
           <h1 className="mt-7 font-display leading-[0.82] tracking-[0.01em] text-cream">
+            <span
+              className="hero-in mb-5 block font-body text-sm font-semibold uppercase leading-normal tracking-[0.18em] text-cream/80 md:text-base"
+              style={{ animationDelay: "0.1s" }}
+            >
+              Nico&apos;s Smokehouse · BBQ &amp; Caribbean Restaurant in Canggu, Bali
+            </span>
             <span className="hero-in block text-[22vw] sm:text-[9rem] lg:text-[9rem] xl:text-[10.5rem]" style={{ animationDelay: "0.15s" }}>
               Smoke.
             </span>

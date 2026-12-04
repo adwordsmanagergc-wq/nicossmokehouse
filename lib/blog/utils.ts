@@ -5,6 +5,8 @@ type PostForMeta = {
   slug: string;
   title: string;
   metaDescription: string;
+  /** Optional search-result title (kept under ~60 chars). Used as-is, without the site-name suffix. */
+  metaTitle?: string;
   hero: { image: string };
 };
 
@@ -15,19 +17,19 @@ type PostForJsonLd = PostForMeta & {
 /** Builds Next.js Metadata for a blog post — title, canonical, OG, Twitter. */
 export function buildPostMetadata(post: PostForMeta): Metadata {
   return {
-    title: `${post.title} | ${site.name}`,
+    title: post.metaTitle ? { absolute: post.metaTitle } : `${post.title} | ${site.name}`,
     description: post.metaDescription,
     alternates: { canonical: `/${post.slug}` },
     openGraph: {
       type: "article",
       url: `${site.url}/${post.slug}`,
-      title: post.title,
+      title: post.metaTitle ?? post.title,
       description: post.metaDescription,
       images: [{ url: post.hero.image, width: 1200, height: 630, alt: post.title }],
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
+      title: post.metaTitle ?? post.title,
       description: post.metaDescription,
       images: [post.hero.image],
     },

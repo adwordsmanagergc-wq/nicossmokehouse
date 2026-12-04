@@ -11,10 +11,11 @@ import Reveal from "@/components/Reveal";
 
 const page = {
   slug: "catering-bali",
-  title: "BBQ, Caribbean & Peri Peri Catering in Bali",
+  title: "BBQ Catering in Bali: Texas, Caribbean & Peri Peri",
+  metaTitle: "BBQ Catering Bali | Villa, Wedding & Event Catering | Nico's",
   eyebrow: "Catering · Bali",
   metaDescription:
-    "Nico's Smokehouse catering across Bali — Texas BBQ, Caribbean and Peri Peri. Villas, weddings, corporate. Nine areas from Canggu to Uluwatu.",
+    "BBQ catering anywhere in Bali: 14-hour smoked brisket, ribs, jerk chicken and peri peri for villas, weddings and events of 6 to 100+ guests. Quote within a day on WhatsApp.",
   subtitle:
     "Three fire cuisines. One kitchen. Delivered to villas, weddings and events across Bali.",
   meta: `${site.name} · Serving all of ${site.address.region} · Open 12pm – 12am Daily`,

@@ -8,10 +8,11 @@ import { caribbeanFoodPost } from "@/lib/blog/caribbean-food";
  */
 export const caribbeanCatering = {
   slug: "caribbean-catering-bali",
+  metaTitle: "Caribbean Catering Bali | Jerk Chicken & Curry Goat | Nico's",
   title: "Caribbean Catering in Bali — Jerk Chicken, Curry Goat & Oxtail",
   eyebrow: "Catering · Caribbean",
   metaDescription:
-    "Caribbean catering across Bali — jerk chicken, curry goat, oxtail and Jamaican sides for your villa, wedding or event. WhatsApp Nico's to book.",
+    "Caribbean catering anywhere in Bali: jerk chicken, curry goat, oxtail and Jamaican sides for villas, weddings and events. Quote within a day on WhatsApp.",
   subtitle:
     "Bring authentic Jamaican jerk chicken, curry goat and Caribbean soul food to your villa, wedding or event — anywhere in Bali.",
   meta: `${site.name} · Catering across ${site.address.region} · Open 12pm – 12am Daily`,

@@ -3,10 +3,11 @@ import { site, links, IMAGES } from "@/lib/content";
 /** Copy for the "Where to Find Texas BBQ in Canggu, Bali" blog post. */
 export const texasBbqPost = {
   slug: "texas-bbq-canggu-bali",
+  metaTitle: "Texas BBQ in Canggu, Bali | 14-Hour Smoked Brisket | Nico's",
   title: "Where to Find Texas BBQ in Canggu, Bali",
   eyebrow: "Blog · Texas BBQ",
   metaDescription:
-    "Authentic Texas BBQ in Canggu, Bali. 14-hour smoked brisket, US Prime pork ribs, beef ribs and smoked sausage at Nico's Smokehouse.",
+    "Real Texas BBQ in Canggu: 14-hour smoked brisket, US Prime pork ribs, beef ribs and smoked sausage. Air-conditioned dining, open daily 12pm to midnight.",
   subtitle:
     "Craving slow-smoked brisket, tender ribs, or juicy smoked sausage in Bali? Nico's Smokehouse brings authentic Texas BBQ to Canggu.",
   meta: `${site.name} · ${site.area}, ${site.address.region} · Open 12pm – 12am Daily`,
