@@ -1,50 +1,27 @@
 import Link from "next/link";
-import { ChevronDown, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { SUBURB_LIST } from "@/lib/catering/suburbs";
 
 /**
- * Native <details> disclosure styled as a dropdown box.
- * All suburb links are in the DOM (crawlable), no JavaScript required.
- * Optionally exclude the current suburb when this is used on a suburb page.
+ * Areas we cater, shown as plain text with one link to the catering hub.
+ * Area details live in one place (/catering-bali#areas) instead of
+ * separate near-duplicate area pages.
  */
-export default function SuburbSelector({
-  label = "Choose your suburb",
-  currentSlug,
-  cuisineName,
-}: {
-  label?: string;
-  currentSlug?: string;
-  cuisineName?: string;
-}) {
-  const items = SUBURB_LIST.filter((s) => s.slug !== currentSlug);
-  const summary = cuisineName
-    ? `Choose your ${cuisineName} catering suburb`
-    : label;
-
+export default function SuburbSelector({ cuisineName }: { cuisineName?: string }) {
+  const names = SUBURB_LIST.map((s) => s.name);
+  const list = `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
   return (
-    <details className="group mx-auto w-full max-w-md rounded-xl border border-amber-700/40 bg-black/50">
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4 [&::-webkit-details-marker]:hidden">
-        <span className="flex items-center gap-2 text-cream">
-          <MapPin className="h-5 w-5 text-fire" aria-hidden="true" />
-          <span className="font-semibold">{summary}</span>
-        </span>
-        <ChevronDown
-          className="h-5 w-5 shrink-0 text-fire transition-transform group-open:rotate-180"
-          aria-hidden="true"
-        />
-      </summary>
-      <ul className="grid grid-cols-2 gap-1 border-t border-brown/20 p-2 sm:grid-cols-3">
-        {items.map((s) => (
-          <li key={s.slug}>
-            <Link
-              href={`/catering-${s.slug}`}
-              className="block rounded-md px-3 py-2 text-sm text-cream/80 transition hover:bg-brown/20 hover:text-fire"
-            >
-              {s.name}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </details>
+    <div className="mx-auto w-full max-w-xl text-center">
+      <p className="text-cream/80">
+        {cuisineName ? `${cuisineName} catering` : "Catering"} delivered to {list}, and further afield on request.
+      </p>
+      <Link
+        href="/catering-bali#areas"
+        className="mt-5 inline-flex items-center gap-2 rounded-full border border-amber-700/40 bg-black/50 px-5 py-3 text-sm font-semibold text-cream transition hover:border-fire hover:text-fire"
+      >
+        <MapPin className="h-4 w-4 text-fire" aria-hidden="true" />
+        What to expect in your area
+      </Link>
+    </div>
   );
 }

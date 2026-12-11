@@ -21,7 +21,7 @@ export default function CateringTeaser() {
           <div className="absolute -bottom-6 left-6 right-6 rounded-2xl border border-white/10 bg-char/85 p-5 backdrop-blur-xl sm:left-auto sm:right-[-1.5rem] sm:w-72">
             <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-fire">We deliver the feast to</p>
             <p className="mt-2 text-sm leading-relaxed text-cream/80">
-              {footer.catering.areas.map((a) => a.label).join(" · ")}
+              {footer.catering.areas.join(" · ")}
             </p>
           </div>
         </Reveal>

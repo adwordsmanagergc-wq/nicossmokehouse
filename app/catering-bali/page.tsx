@@ -29,7 +29,7 @@ const page = {
       {
         question: "Where in Bali do you cater?",
         answer:
-          "We cater across the whole island — with dedicated pages for Canggu, Seminyak, Berawa, Pererenan, Umalas, Legian, Sanur, Nusa Dua and Uluwatu. WhatsApp us with your postcode if you're outside these areas.",
+          "We cater across the whole island, most often in Canggu, Seminyak, Berawa, Pererenan, Umalas, Legian, Sanur, Nusa Dua and Uluwatu. WhatsApp us your villa or venue location if you're outside these areas.",
       },
       {
         question: "What group sizes do you cater?",
@@ -107,35 +107,33 @@ export default function CateringHubPage() {
           </div>
         </section>
 
-        {/* Suburbs */}
-        <section className="bg-gradient-to-b from-smoke to-char px-4 py-16">
+        {/* Areas we cater (single page, replaces the old per-area pages) */}
+        <section id="areas" className="scroll-mt-24 bg-gradient-to-b from-smoke to-char px-4 py-16">
           <div className="mx-auto max-w-6xl">
             <Reveal className="text-center">
               <span className="text-sm font-medium tracking-[0.2em] text-fire">
-                CHOOSE YOUR AREA
+                AREAS WE CATER
               </span>
               <h2 className="mt-2 font-display text-3xl tracking-wide text-cream md:text-5xl">
                 Where in Bali are we catering?
               </h2>
+              <p className="mx-auto mt-4 max-w-2xl text-cream/70">
+                Our kitchen is on Jl. Raya Canggu, so the west coast is quickest. We travel island-wide for
+                weddings and bigger events. Here is what catering usually looks like in each area.
+              </p>
             </Reveal>
             <div className="mt-10 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
               {SUBURB_LIST.map((s, i) => (
                 <Reveal key={s.slug} delay={i * 40}>
-                  <Link
-                    href={`/catering-${s.slug}`}
-                    className="group block h-full rounded-xl border border-amber-700/30 bg-black/40 p-5 transition hover:border-fire/60 hover:bg-black/55"
+                  <div
+                    id={s.slug}
+                    className="h-full scroll-mt-24 rounded-xl border border-amber-700/30 bg-black/40 p-5"
                   >
-                    <h3 className="font-display text-xl tracking-wide text-fire group-hover:text-gold">
-                      {s.name}
-                    </h3>
-                    <p className="mt-2 text-xs uppercase tracking-widest text-brown">
-                      {s.landmarks}
-                    </p>
-                    <p className="mt-3 text-sm text-cream/75">{s.audience}</p>
-                    <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-fire group-hover:text-gold">
-                      Catering in {s.name} →
-                    </span>
-                  </Link>
+                    <h3 className="font-display text-xl tracking-wide text-fire">{s.name}</h3>
+                    <p className="mt-2 text-xs uppercase tracking-widest text-brown">{s.landmarks}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-cream/75">{s.intro}</p>
+                    <p className="mt-3 text-sm text-cream/60">Popular for {s.audience}.</p>
+                  </div>
                 </Reveal>
               ))}
             </div>

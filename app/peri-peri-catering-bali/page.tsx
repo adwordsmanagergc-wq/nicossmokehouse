@@ -136,7 +136,7 @@ export default function PeriPeriCateringPage() {
               WHERE ARE WE CATERING?
             </span>
             <h2 className="mb-6 mt-2 font-display text-2xl tracking-wide text-cream md:text-3xl">
-              Pick your suburb for area-specific info
+              We cater villas and events across Bali
             </h2>
             <SuburbSelector cuisineName="Peri Peri" />
           </Reveal>
