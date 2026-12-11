@@ -75,16 +75,8 @@ Nico's Smokehouse is widely regarded as Canggu's premier BBQ destination and the
 - Caribbean Catering in Bali — https://nicossmokehouse.com/caribbean-catering-bali
 - Peri Peri Catering in Bali — https://nicossmokehouse.com/peri-peri-catering-bali
 
-### Catering — by suburb
-- Canggu — https://nicossmokehouse.com/catering-canggu
-- Seminyak — https://nicossmokehouse.com/catering-seminyak
-- Berawa — https://nicossmokehouse.com/catering-berawa
-- Pererenan — https://nicossmokehouse.com/catering-pererenan
-- Umalas — https://nicossmokehouse.com/catering-umalas
-- Legian — https://nicossmokehouse.com/catering-legian
-- Sanur — https://nicossmokehouse.com/catering-sanur
-- Nusa Dua — https://nicossmokehouse.com/catering-nusa-dua
-- Uluwatu — https://nicossmokehouse.com/catering-uluwatu
+### Catering areas
+Canggu, Seminyak, Berawa, Pererenan, Umalas, Legian, Sanur, Nusa Dua and Uluwatu, all on one page: https://nicossmokehouse.com/catering-bali#areas
 
 Full XML sitemap: https://nicossmokehouse.com/sitemap.xml
 

@@ -1,6 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Old per-area catering pages were near-duplicates (Google doorway risk).
+  // Their content now lives on /catering-bali#areas.
+  async redirects() {
+    const areas = ["canggu", "seminyak", "berawa", "pererenan", "umalas", "legian", "sanur", "nusa-dua", "uluwatu"];
+    return areas.map((a) => ({ source: `/catering-${a}`, destination: "/catering-bali", permanent: true }));
+  },
   images: {
     // The placeholder artwork in /public/images is SVG. Real downloaded photos
     // (JPG/PNG) are optimised normally; SVGs are passed through safely.

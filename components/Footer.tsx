@@ -101,7 +101,6 @@ export default function Footer() {
 
           <Column title={footer.blogs.label} items={footer.blogs.links} />
           <Column title="Catering" items={footer.catering.links} />
-          <Column title="Catering Areas" items={footer.catering.areas} />
         </div>
 
         <div className="flex flex-col gap-2 border-t border-white/10 pt-8 text-xs text-brown/80 md:flex-row md:justify-between">

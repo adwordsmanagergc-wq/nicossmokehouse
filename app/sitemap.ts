@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/content";
-import { SUBURB_LIST } from "@/lib/catering/suburbs";
 import { CUISINE_LIST } from "@/lib/catering/cuisines";
 
 const BLOG_SLUGS = [
@@ -50,12 +49,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
 
-    // Suburb-specific catering pages
-    ...SUBURB_LIST.map((s) => ({
-      url: `${site.url}/catering-${s.slug}`,
-      lastModified: now,
-      changeFrequency: monthly,
-      priority: 0.7,
-    })),
   ];
 }
